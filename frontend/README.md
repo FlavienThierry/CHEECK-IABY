@@ -1,12 +1,66 @@
-# React + Vite
+# CHEECK'IABY
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Application web d'échecs développée avec **React** pour le frontend et **Laravel** pour le backend. Ce projet est une plateforme où les amateurs d'échecs peuvent jouer et s'amuser.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### Technologies
 
-## Expanding the ESLint configuration
+* **Frontend**: React, React-router-dom, react-chessboard, chess.js
+* **Backend**: Laravel (en cours de développement)
+* **Autres**: Bootstrap (pour le style)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+### Fonctionnalités
+
+La version actuelle du frontend inclut :
+
+-   **Page d'accueil interactive**:
+    -   Un échiquier fonctionnel où l'on peut déplacer des pièces.
+    -   Des options pour choisir de jouer en tant que Blanc ou Noir.
+    -   Un minuteur pour les deux joueurs (avec options de temps).
+    -   Des boutons pour commencer une nouvelle partie, abandonner ou réinitialiser.
+    -   Un affichage des pièces capturées.
+-   **Structure de base**: Le projet est configuré avec deux composants principaux, `Index.jsx` et `ChessGame.jsx`.
+
+  ### Installation et démarrage
+
+#### Prérequis
+
+Assurez-vous d'avoir les éléments suivants installés :
+
+* Node.js (version 18+)
+* npm ou yarn
+
+#### Instructions
+
+1.  **Clonez le dépôt** :
+    ```sh
+    git clone https://github.com/FlavienThierry/CHEECK-IABY/
+    cd CHEECK-IABY/
+    ```
+
+2.  **Installez les dépendances** :
+    ```sh
+    npm install
+    # ou
+    yarn install
+    ```
+
+3.  **Démarrez le serveur de développement** :
+    ```sh
+    npm run dev
+    # ou
+    yarn dev
+    ```
+
+4.  **Ouvrez l'application** : L'application sera disponible à l'adresse `http://localhost:5173` (ou un autre port, vérifiez le message du terminal).
+
+### À venir
+
+Voici les prochaines fonctionnalités prévues :
+
+-   **Intégration du backend Laravel**: Connexion à l'API pour la gestion des utilisateurs, des parties et des statistiques.
+-   **Gestion des utilisateurs**: Inscription, connexion, profils.
+-   **Sauvegarde des parties**: Possibilité de sauvegarder et de rejouer des parties.
+-   **Multijoueur en ligne**: Jouer contre d'autres utilisateurs en temps réel.
+-   **Améliorations de l'interface utilisateur**: Refonte du design et ajout d'animations.
