@@ -1,0 +1,34 @@
+#root {
+  max-width: 1360px;
+}
+.btn-dark-mode{
+  width: 20px;
+  height: 20px;
+  border: 1px solid;
+  border-radius: 50%;
+  cursor: pointer;
+  margin: 10px;
+}
+.btn-dark-mode:hover{
+  width: 20px;
+  height: 20px;
+  border: 1px solid;
+  border-radius: 50%;
+  cursor: pointer;
+  background-color: grey;
+}
+.light{
+  border-bottom-left-radius: 50%;
+}
+
+@keyframes shake {
+  0% {transform : translateX(0);}
+  25% {transform : translateX(-5px);}
+  50% {transform : translateX(5px);}
+  75% {transform : translateX(-5px);}
+  100% {transform : translateX(0);}
+}
+
+.shake-animation{
+  animation: shake 0.5s ease-in-out;
+}

@@ -1,0 +1,49 @@
+:root{
+  a{
+    text-decoration: none;
+    color: black;
+  }
+  a:hover{
+    color:#8B4513;
+  }
+  button{
+    height: 40px;
+    border: none;
+    border-radius: 4px;
+  }
+  .theme{
+    border-radius: 50%;
+    width: 18px;
+    height: 25px;
+  }
+}
+.couleur_primaire{
+  background-color: #8B4513;
+  color: white;
+  height: 35px;
+}
+.couleur_secondaire{
+  background-color:#a5893e;
+}
+
+select, input, button{
+  color: white;
+  border: none;
+  border-radius: 5px;
+  height: 35px;
+  width: 120px;
+  text-align: center;
+}
+
+
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  50% { transform: translateX(5px); }
+  75% { transform: translateX(-5px); }
+  100% { transform: translateX(0); }
+}
+
+.shake-animation {
+  animation: shake 0.5s ease-in-out;
+}
